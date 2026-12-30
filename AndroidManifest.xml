@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.shiying.save" android:versionCode="19" android:versionName="2.17">
+<uses-sdk android:minSdkVersion="29" android:targetSdkVersion="34"/>
+<uses-permission android:name="android.permission.INTERNET"/>
+<application android:icon="@mipmap/shiying" android:roundIcon="@mipmap/shiying" android:allowBackup="false" android:extractNativeLibs="true" android:usesCleartextTraffic="true" android:label="拾影" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+<activity android:name=".Main" android:exported="true" android:launchMode="singleTop" android:configChanges="orientation|screenSize|keyboardHidden">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+<intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>
+</activity></application></manifest>
+
+
